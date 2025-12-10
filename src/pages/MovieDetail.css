@@ -1,0 +1,265 @@
+.movie-detail {
+    min-height: 100vh;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #111;
+}
+
+.movie-detail--hero {
+    min-height: 100vh; 
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    transition: background-image 0.5s ease-in-out;
+}
+
+.movie-detail--vertical {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to top, #111 10%, transparent 95%);
+    display: flex;
+    flex-direction: column;
+}
+
+.movie-detail--horizontal {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to right, #111 25%, transparent 80%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; 
+    padding: 100px 50px 50px 60px; 
+}
+
+.movie-detail--name {
+    font-size: 60px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+    max-width: 90%;
+    line-height: 1.1;
+}
+
+.movie-detail--info {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.movie-detail--points { color: #46d369; font-weight: 900; }
+.movie-detail--year, .movie-detail--seasons { color: #ccc; }
+
+.movie-detail--description {
+    font-size: 20px;
+    color: #ddd;
+    max-width: 700px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+}
+
+.movie-detail--genres {
+    font-size: 16px;
+    color: #999;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.movie-detail--buttons {
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center; 
+    gap: 15px;
+}
+
+.btn-play, .btn-mylist, .btn-trailer {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: transform 0.2s, background 0.2s, opacity 0.2s;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Botão Minha Lista */
+.btn-mylist {
+    background-color: rgba(109, 109, 110, 0.7);
+    color: white;
+    backdrop-filter: blur(5px);
+}
+.btn-mylist:hover { 
+    background-color: rgba(109, 109, 110, 1); 
+    transform: scale(1.05); 
+}
+
+/* Botão Trailer  */
+.btn-trailer {
+    background-color: rgba(51, 51, 51, 0.8);
+    color: white;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.btn-trailer:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+.movie-detail--section {
+    margin-top: 40px;
+    max-width: 900px;
+}
+
+.movie-detail--section h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: white;
+    border-left: 5px solid #e50914;
+    padding-left: 15px;
+}
+
+.cast-list {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 15px;
+    scrollbar-width: thin;
+    scrollbar-color: #e50914 #333;
+}
+
+.cast-item {
+    text-align: center;
+    min-width: 110px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.cast-item:hover { transform: translateY(-5px); }
+
+.cast-item img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 3px solid transparent;
+    transition: border 0.3s;
+}
+.cast-item:hover img { border-color: #e50914; }
+
+.cast-item span { font-size: 14px; color: #ccc; }
+
+.provider-list { display: flex; gap: 15px; flex-wrap: wrap; }
+.provider-logo {
+    width: 55px; height: 55px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    transition: transform 0.2s;
+}
+.provider-logo:hover { transform: scale(1.1); }
+
+/* --- ÁREA DE AVALIAÇÃO --- */
+.movie-detail--review-area {
+    margin-top: 60px;
+    margin-bottom: 60px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    max-width: 600px;
+}
+
+.movie-detail--review-area h3 { margin-top: 0; margin-bottom: 15px; }
+
+.star-rating { font-size: 35px; cursor: pointer; margin-bottom: 15px; display: inline-block; }
+.star { color: #555; transition: color 0.2s; }
+.star:hover, .star.filled { color: #ffd700; text-shadow: 0 0 10px rgba(255, 215, 0, 0.5); }
+
+.movie-detail--review-area textarea {
+    width: 100%; height: 100px;
+    background: rgba(0, 0, 0, 0.3); color: white;
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 15px; border-radius: 8px; resize: none; outline: none;
+}
+.movie-detail--review-area textarea:focus { border-color: #e50914; background: rgba(0,0,0,0.5); }
+
+.btn-send-review {
+    width: 100%; margin-top: 15px; padding: 12px;
+    background-color: #e50914; color: white;
+    border: none; border-radius: 8px; font-weight: bold; cursor: pointer;
+    transition: background 0.3s;
+}
+.btn-send-review:hover { background-color: #f40612; }
+
+.modal-overlay {
+    position: fixed;
+    top: 0; 
+    left: 0;
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9); 
+    z-index: 10000; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s ease-in-out; 
+}
+
+.modal-content {
+    position: relative;
+    width: 80%;
+    max-width: 900px;
+    aspect-ratio: 16 / 9; 
+    background: #000;
+    box-shadow: 0 0 30px rgba(229, 9, 20, 0.3); /* Um leve brilho vermelho */
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.modal-close {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    transition: color 0.2s;
+    z-index: 10001;
+}
+
+.modal-close:hover {
+    color: #e50914;
+    transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+    .movie-detail--horizontal { padding: 80px 20px 20px 20px; }
+    .movie-detail--name { font-size: 35px; }
+    .movie-detail--description { font-size: 16px; }
+    
+    .movie-detail--buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .btn-play, .btn-mylist, .btn-trailer {
+        justify-content: center;
+        width: 100%;
+    }
+}

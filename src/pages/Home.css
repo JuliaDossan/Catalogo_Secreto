@@ -1,0 +1,26 @@
+.home-container {
+  padding: 100px;
+  max-width: 3000px;
+  margin: 0 auto;
+}
+
+.home-container h1 {
+  padding-top: 100px;
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-bottom: 40px;
+  max-width: 3000px;
+  margin: 0 auto;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .movie-grid {
+    gap: 8px;    
+  }
+}

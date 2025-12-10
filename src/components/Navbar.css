@@ -1,0 +1,154 @@
+body {
+    padding-top: 80px; 
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #008080; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 0 4%; 
+    box-sizing: border-box;
+    z-index: 2000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex: 1; 
+}
+
+.hamburger-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.hamburger-btn:hover {
+    transform: scale(1.1);
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 50px; 
+    width: auto;
+    object-fit: contain;
+}
+
+.navbar-center {
+    flex: 2; 
+    display: flex;
+    justify-content: center;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #006666; 
+    border-radius: 4px;
+    padding: 5px 10px;
+    width: 100%;
+    max-width: 400px; 
+    border: 1px solid transparent;
+    transition: border 0.3s;
+}
+
+.search-box:focus-within {
+    border: 1px solid #ffffff; 
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    padding: 5px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-box input::placeholder {
+    color: #b3cccc; 
+}
+
+.search-box button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0 5px;
+    filter: grayscale(1) invert(1); 
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+    flex: 1;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: opacity 0.2s;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+.user-profile-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.user-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.arrow-down {
+    color: white;
+    font-size: 10px;
+}
+
+@media (max-width: 768px) {
+    .nav-link {
+        display: none; 
+    }
+
+    .navbar {
+        padding: 0 15px;
+    }
+
+    .logo-img {
+        height: 25px; 
+    }
+    
+    .navbar-center {
+        display: none; 
+    }
+}

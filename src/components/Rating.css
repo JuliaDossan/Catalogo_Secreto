@@ -1,0 +1,32 @@
+.rating {
+  margin-bottom: 15px;
+}
+
+.rating label {
+  display: block;
+  color: #1c7476;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.stars {
+  display: flex;
+  gap: 5px;
+}
+
+.star {
+  font-size: 24px;
+  cursor: pointer;
+  opacity: 0.3;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.star:hover {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.star.filled {
+  opacity: 1;
+  color: #FFD700;
+}

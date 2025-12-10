@@ -1,0 +1,44 @@
+.movie-link {
+  text-decoration: none;
+}
+
+.movie-card {
+  background: #1E1E1E;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.7);
+  border: 2px solid #1c7476;
+}
+
+.movie-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  background: #333;
+}
+
+.movie-info {
+  padding: 12px;
+  background: #1E1E1E;
+}
+
+.movie-title {
+  margin: 0;
+  color: #F0F0F0;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-cla: 2;
+  -webkit-box-orient: vertical;
+}

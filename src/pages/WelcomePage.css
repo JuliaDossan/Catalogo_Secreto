@@ -1,0 +1,33 @@
+.welcome-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.welcome-logo {
+    width: 500px;
+    margin-bottom: 100px;
+}
+
+.welcome-buttons {
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+    width: 150px;
+}
+
+.welcome-buttons button {
+    border: 2px solid #000;
+    background-color: white;
+    padding: 10px 0;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s ease;
+}
+
+.welcome-buttons button:hover {
+    background-color: #f1f1f1;
+}
